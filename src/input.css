@@ -1,0 +1,11 @@
+/* npx @tailwindcss/cli -i ./src/input.css -o ./dist/output.css --watch */
+@import "tailwindcss";
+
+:root {
+  --primary-color: #0092E4;
+  --secondary-color: #103656;
+}
+
+.card{
+  background-image: url('../images/card/bg.png');
+}
